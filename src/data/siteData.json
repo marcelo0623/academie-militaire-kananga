@@ -1,0 +1,80 @@
+{
+  "hero": {
+    "title": "Académie Militaire de Kananga",
+    "subtitle": "Discipline - Patriotisme - Excellence",
+    "description": "Former l'élite intellectuelle, morale et tactique des Forces Armées de la République Démocratique du Congo. Forgez votre destin au service de la Nation.",
+    "ctaPrimary": "Découvrir l'Académie",
+    "ctaSecondary": "Nous contacter"
+  },
+  "commandant": {
+    "grade": " général-major",
+    "name": " Robert Kasongo",
+    "title": "Le Mot du Commandant",
+    "message": "Bienvenue sur le portail officiel de l'Académie Militaire de Kananga. Notre mission suprême est de tremper le caractère, d'élever l'esprit et de fortifier le corps des futurs cadres officiers de la Nation. Face aux défis sécuritaires contemporains, nous opposons une formation d'excellence, alliant rigueur académique et maîtrise tactique absolue.",
+    "avatar": "/general.jpg"
+  },
+  "about": {
+    "title": "Qui sommes-nous ?",
+    "history": "Fondée pour répondre au besoin crucial de cadres d'élite pour la défense nationale, l'Académie Militaire de Kananga est le creuset historique de la formation des officiers en République Démocratique du Congo. Elle a forgé des générations de leaders militaires dévoués à la souveraineté de la patrie.",
+    "mission": "Assurer la formation initiale, académique et militaire, des futurs officiers de carrière des forces armées, en leur inculquant les compétences tactiques et les valeurs morales nécessaires au commandement.",
+    "vision": "Devenir un centre d'excellence régional incontournable en matière de doctrine stratégique, d'innovation tactique et de leadership militaire en Afrique Centrale.",
+    "values": [
+      { "name": "Discipline", "desc": "Soumission stricte aux lois et règlements militaires, clé de voûte de notre efficacité opérationnelle." },
+      { "name": "Patriotisme", "desc": "Amour indéfectible de la patrie et sens du sacrifice suprême pour la souveraineté nationale." },
+      { "name": "Excellence", "desc": "Recherche constante de la perfection tant académique que tactique sur le terrain." }
+    ]
+  },
+  "formations": [
+    {
+      "id": "officiers",
+      "title": "Formation des Officiers",
+      "duration": "3 à 5 ans",
+      "description": "Cursus complet académique et militaire menant au grade de sous-lieutenant, combinant sciences de l'ingénieur/gestion et art de la guerre.",
+      "requirements": "Diplôme d'État, âge limite de 22 ans, nationalité congolaise, excellente condition physique et morale."
+    },
+    {
+      "id": "sous-officiers",
+      "title": "Formation des Sous-Officiers",
+      "duration": "2 ans",
+      "description": "Programme intensif axé sur le commandement intermédiaire, l'encadrement de proximité et la maîtrise technique des équipements opérationnels.",
+      "requirements": "Diplôme d'État ou équivalent, rigueur exemplaire, aptitude physique avérée."
+    },
+    {
+      "id": "leadership",
+      "title": "Leadership Militaire",
+      "duration": "6 mois",
+      "description": "Module de perfectionnement pour le développement des compétences managériales, de la prise de décision en situation critique et de l'éthique du commandement.",
+      "requirements": "Être déjà en fonction ou sur sélection rigoureuse de l'État-Major."
+    }
+  ],
+  "admissions": {
+    "process": [
+      { "step": "1", "title": "Inscription en ligne", "desc": "Dépôt du dossier numérique complet via notre plateforme sécurisée." },
+      { "step": "2", "title": "Tests Physiques", "desc": "Épreuves d'endurance, de force et examens médicaux stricts." },
+      { "step": "3", "title": "Concours Écrit", "desc": "Évaluation de culture générale, mathématiques, logique et anglais." },
+      { "step": "4", "title": "Entretien de Sélection", "desc": "Grand oral devant le jury de commandement de l'Académie." }
+    ],
+    "documents": [
+      "Copie certifiée conforme du Diplôme d'État",
+      "Attestation de nationalité congolaise",
+      "Extrait de casier judiciaire vierge",
+      "Certificat d'aptitude physique délivré par un médecin militaire"
+    ]
+  },
+  "actualites": [
+    {
+      "id": "1",
+      "title": "Cérémonie de remise des brevets - Promotion 2026",
+      "date": "15 Juillet 2026",
+      "excerpt": "Retour en images sur la solennelle cérémonie de fin de cycle présidée par les plus hautes autorités militaires.",
+      "image": "/ceremonie.jpg"
+    },
+    {
+      "id": "2",
+      "title": "Lancement du nouvel exercice tactique interarmes",
+      "date": "02 Juillet 2026",
+      "excerpt": "Déploiement sur le terrain des élèves officiers pour une simulation de gestion de crise asymétrique en conditions réelles.",
+      "image": "/l.jpg"
+    }
+  ]
+}
